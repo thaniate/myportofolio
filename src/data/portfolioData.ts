@@ -36,6 +36,7 @@ export interface ProjectItem {
   statusLabel?: string;
   thumbnail: string;
   thumbnailAlt: string;
+  previewKind?: 'smartwaste' | 'hipmi';
   accent: AccentColor;
   featured?: boolean;
 }
@@ -177,8 +178,61 @@ export const ABOUT_HIGHLIGHTS: string[] = [
  */
 export const PROJECTS: ProjectItem[] = [
   {
-    id: 'emkm-id',
+    id: 'smart-waste-management',
     index: '01',
+    name: 'Smart Waste Management',
+    category: 'Web Development',
+    description:
+      'A smart waste management web platform built to support cleaner waste tracking, sorting awareness, and practical sustainability workflows.',
+    details:
+      'Deployed live on Vercel as a functional environmental technology web application, focused on accessible digital waste management and structured user interaction.',
+    technologies: ['Web Application', 'Responsive UI', 'Sustainability Tech', 'Vercel'],
+    websiteUrl: 'https://smartwastemanagement-gamma.vercel.app/',
+    statusLabel: 'LIVE WEBSITE',
+    thumbnail: '/src/assets/images/project_web_development_1796421237465.jpg',
+    thumbnailAlt: 'Smart Waste Management live web platform preview',
+    previewKind: 'smartwaste',
+    accent: 'green',
+    featured: true,
+  },
+  {
+    id: 'hipmi-connect',
+    index: '02',
+    name: 'HIPMI Connect',
+    category: 'Business & Technology',
+    description:
+      'A digital hub built to connect young entrepreneurs, streamline organizational collaboration, and strengthen the HIPMI community ecosystem.',
+    details:
+      'Created to bridge entrepreneurship networking and accessible digital tools, reflecting hands-on leadership experience within HIPMI PT IDE LPKIA.',
+    technologies: ['Web Platform', 'Community Hub', 'Entrepreneurship Network'],
+    websiteUrl: 'https://hipmi-connect.ai.studio/',
+    statusLabel: 'LIVE WEBSITE',
+    thumbnail: '/src/assets/images/project_entrepreneurship_venture_1796421237211.jpg',
+    thumbnailAlt: 'HIPMI Connect digital entrepreneurship platform preview',
+    previewKind: 'hipmi',
+    accent: 'orange',
+    featured: true,
+  },
+  {
+    id: 'creative-digital-projects',
+    index: '03',
+    name: 'Creative & Digital Projects',
+    category: 'Creative',
+    description:
+      'A collection of creative work, digital content, visual design, and featured promotional showcase.',
+    details:
+      'Visual communication, campaign layouts, social content systems, and short-form digital storytelling crafted across Canva, Figma, Adobe Photoshop, Premiere, and CapCut.',
+    technologies: ['Figma', 'Adobe Photoshop', 'Canva', 'Adobe Premiere', 'CapCut'],
+    websiteUrl: 'https://share.google/0YymHquw9J5jLfv4h',
+    statusLabel: 'FEATURED SHOWCASE',
+    thumbnail: '/src/assets/images/project_creative_digital_1796421238417.jpg',
+    thumbnailAlt: 'Creative direction swatches, tablet wireframes, and editorial print spreads',
+    accent: 'pink',
+    featured: true,
+  },
+  {
+    id: 'emkm-id',
+    index: '04',
     name: 'EMKM.id',
     category: 'Business & Technology',
     description:
@@ -195,7 +249,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'web-development-project',
-    index: '02',
+    index: '05',
     name: 'Web Development Project',
     category: 'Web Development',
     description:
@@ -207,11 +261,11 @@ export const PROJECTS: ProjectItem[] = [
     statusLabel: 'COMING SOON',
     thumbnail: '/src/assets/images/project_web_development_1796421237465.jpg',
     thumbnailAlt: 'Editorial web development interface showcased on desktop display',
-    accent: 'orange',
+    accent: 'blue',
   },
   {
     id: 'business-entrepreneurship',
-    index: '03',
+    index: '06',
     name: 'Business & Entrepreneurship',
     category: 'Entrepreneurship',
     description:
@@ -224,22 +278,6 @@ export const PROJECTS: ProjectItem[] = [
     thumbnail: '/src/assets/images/project_entrepreneurship_venture_1796421237211.jpg',
     thumbnailAlt: 'Business planning, brand identity cards, and product development flat-lay',
     accent: 'green',
-  },
-  {
-    id: 'creative-digital-projects',
-    index: '04',
-    name: 'Creative & Digital Projects',
-    category: 'Creative',
-    description:
-      'A collection of creative work, digital content, design, and promotional projects.',
-    details:
-      'Visual communication, campaign layouts, social content systems, and short-form digital storytelling crafted across Canva, Figma, Adobe Photoshop, Premiere, and CapCut.',
-    technologies: ['Figma', 'Adobe Photoshop', 'Canva', 'Adobe Premiere', 'CapCut'],
-    websiteUrl: '', // [INSERT PROJECT URL IF AVAILABLE]
-    statusLabel: 'COMING SOON',
-    thumbnail: '/src/assets/images/project_creative_digital_1796421238417.jpg',
-    thumbnailAlt: 'Creative direction swatches, tablet wireframes, and editorial print spreads',
-    accent: 'pink',
   },
 ];
 

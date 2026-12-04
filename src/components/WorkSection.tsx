@@ -1,10 +1,11 @@
 import {motion} from 'motion/react';
 import {ArrowUpRight} from 'lucide-react';
 import {PROJECTS, ProjectItem} from '../data/portfolioData';
-import {ProjectCard} from './ProjectCard';
+import {ProjectCard, isValidExternalUrl} from './ProjectCard';
 
 const CATEGORIES = [
   'All',
+  'Live Projects',
   'Business & Technology',
   'Web Development',
   'Entrepreneurship',
@@ -25,7 +26,9 @@ export function WorkSection({
   const filteredProjects =
     selectedCategory === 'All'
       ? PROJECTS
-      : PROJECTS.filter((project) => project.category === selectedCategory);
+      : selectedCategory === 'Live Projects'
+        ? PROJECTS.filter((project) => isValidExternalUrl(project.websiteUrl))
+        : PROJECTS.filter((project) => project.category === selectedCategory);
 
   return (
     <section id="work" className="py-20 sm:py-28 border-b border-[#171717]/12">
