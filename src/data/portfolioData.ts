@@ -71,7 +71,7 @@ export interface AchievementItem {
 
 export interface SkillGroup {
   id: string;
-  title: 'BUSINESS' | 'CREATIVE' | 'TECHNICAL';
+  title: 'BUSINESS & OPERATIONS' | 'DIGITAL & TECHNICAL' | 'COMMUNICATION';
   accent: AccentColor;
   items: string[];
 }
@@ -86,7 +86,9 @@ export const ACCENT_HEX: Record<AccentColor, string> = {
 export const PROFILE = {
   fullName: 'Sharla Nathania Madina',
   brandName: 'SHARLA NATHANIA',
-  email: 'sharlanate@gmail.com',
+  location: 'Cimahi, West Java',
+  education: 'IDE LPKIA Bandung (2023 – Present)',
+  email: 'nathaniatale@gmail.com',
   linkedinUrl: 'https://linkedin.com/in/sharla-nathania',
   heroPortrait: '/assets/aistudio/Polished_Studio_Portrait_with_Phone__1__3cf383bc.png',
   aboutPortrait: '/assets/aistudio/IMG_6563_fe420c8f.jpg',
@@ -106,8 +108,8 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
   {
     id: 'email',
     label: 'Email',
-    url: 'mailto:sharlanate@gmail.com',
-    placeholderNote: 'sharlanate@gmail.com',
+    url: 'mailto:nathaniatale@gmail.com',
+    placeholderNote: 'nathaniatale@gmail.com',
   },
   {
     id: 'instagram',
@@ -233,17 +235,17 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: 'emkm-id',
     index: '04',
-    name: 'EMKM.id',
+    name: 'EMKM – Financial Accounting Website for MSMEs',
     category: 'Business & Technology',
     description:
-      'A web-based financial management and educational platform designed to help MSMEs manage business finances, calculate cost of goods sold, and understand basic financial administration.',
+      'Project Leader & Manager (P2MW · May 2024 – Present). Initiated and led development of a web-based accounting platform to simplify financial administration, COGS calculation, and selling-price estimation for MSMEs.',
     details:
-      'Built to bridge practical financial literacy and accessible software for Indonesian micro, small, and medium enterprises. Combines structured COGS calculation workflows, cash-flow visibility, and educational modules into one cohesive web platform.',
-    technologies: ['Laravel', 'React', 'TypeScript', 'Inertia.js', 'Tailwind CSS'],
+      'Coordinated the project team and managed deliverables throughout the Student Entrepreneur Development Program (P2MW), overseeing feature planning for cost of goods sold (COGS) calculation, selling-price estimation, and business education content, and presented progress to competition judges and stakeholders.',
+    technologies: ['Laravel', 'Tailwind CSS', 'PHP', 'SQL', 'P2MW Project Leadership'],
     websiteUrl: '', // [INSERT EMKM WEBSITE URL] e.g., 'https://emkm.id'
     statusLabel: 'COMING SOON',
     thumbnail: '/src/assets/images/project_emkm_platform_1796421237062.jpg',
-    thumbnailAlt: 'EMKM.id financial management and COGS calculator platform preview',
+    thumbnailAlt: 'EMKM financial accounting website for MSMEs preview',
     accent: 'blue',
     featured: true,
   },
@@ -286,10 +288,10 @@ export const EXPERIENCES: ExperienceItem[] = [
     id: '234-auto-care',
     index: '01',
     organization: '234 Auto Care',
-    role: 'Head of Sales',
+    role: 'Internship — Sales Strategy & Promotion',
     period: 'July 2025 – September 2025',
     summary:
-      'Led sales execution, customer acquisition, and team target coordination to strengthen service conversion and client retention.',
+      'Led sales strategy and promotional planning for automotive care products (car shampoo and tire polish), coordinated targeted campaigns with marketing and operations teams, and conducted sales outreach.',
     accent: 'orange',
   },
   {
@@ -299,17 +301,17 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: 'Sales Promoter',
     period: 'August 2024 – June 2025',
     summary:
-      'Engaged customers directly at retail and event touchpoints, communicating product value and driving frontline promotional sales.',
+      'Promoted the membership program by explaining benefits and engagement opportunities to prospective members, while collecting and maintaining a prospect database for targeted follow-ups.',
     accent: 'blue',
   },
   {
     id: 'tropicoconut',
     index: '03',
     organization: 'Tropicoconut Kelapa Jelly Brand',
-    role: 'Finance & Content Administrator',
+    role: 'Internship — Finance & Content',
     period: 'February 2025 – April 2025',
     summary:
-      'Managed day-to-day financial administration and transaction records alongside digital brand content coordination.',
+      'Tracked daily and weekly transactions, prepared basic financial reports and budgets for production and marketing, and produced social media content to strengthen brand awareness.',
     accent: 'green',
   },
   {
@@ -319,7 +321,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: 'Assistant Manager',
     period: 'August 2024 – April 2025',
     summary:
-      'Supported daily store operations, workflow supervision, inventory organization, and customer service quality.',
+      'Prepared and presented proposals to improve event planning and execution, coordinated logistics directly with venues, and organized event schedules, run-downs, and resource timelines.',
     accent: 'pink',
   },
   {
@@ -329,18 +331,8 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: 'Sales Promoter',
     period: '2024',
     summary:
-      'Represented fiber internet services through direct outreach, consultative product explanations, and lead conversion.',
+      'Promoted internet packages to individual and business customers, explained features, installation, and after-sales services, and conducted field canvassing, cold calls, and door-to-door outreach.',
     accent: 'blue',
-  },
-  {
-    id: 'languageofus',
-    index: '06',
-    organization: 'LanguageOfUs',
-    role: 'Freelance Designer',
-    period: 'October 2021 – December 2023',
-    summary:
-      'Created visual assets, promotional graphics, and cohesive brand communication materials tailored for digital channels.',
-    accent: 'pink',
   },
 ];
 
@@ -350,7 +342,8 @@ export const LEADERSHIP_ROLES: LeadershipItem[] = [
     organization: 'HIPMI PT IDE LPKIA',
     role: 'Chairperson',
     period: 'January 2025 – July 2026',
-    focus: 'Leading campus entrepreneurship initiatives, strategic partnerships, and organizational direction.',
+    focus:
+      'Set student entrepreneurship priorities, represented the organization in national and international forums, built government, private-sector, and educational partnerships, and led executive teams.',
     accent: 'orange',
   },
   {
@@ -358,36 +351,44 @@ export const LEADERSHIP_ROLES: LeadershipItem[] = [
     organization: 'HMIF',
     role: 'Finance Officer',
     period: '2023 – 2024',
-    focus: 'Oversaw student association budgeting, financial reporting, and transparent fund administration.',
+    focus:
+      'Supported financial planning, budgeting, income and expense tracking, and periodic reporting, coordinating with event teams for cost-conscious budgets and timely fund allocation.',
     accent: 'blue',
   },
   {
     id: 'cdc-lpkia',
-    organization: 'Career Development Centre LPKIA',
-    role: 'Monitoring & Evaluation',
+    organization: 'Career Development Centre (CDC) LPKIA',
+    role: 'Monitoring & Evaluation – Information Systems',
     period: 'January 2024',
-    focus: 'Assessed program execution, participant feedback, and outcome alignment for career readiness events.',
+    focus:
+      'Supported monitoring and evaluation of information management processes during CDC activities and identified improvement opportunities in information flow and system functionality.',
     accent: 'green',
   },
   {
     id: 'cancer-charity',
     organization: "Cancer Children's Charity WP Bandung",
     role: 'Steering Committee Member',
-    focus: 'Guided event planning, cross-team coordination, and community outreach for charitable impact.',
+    period: 'January 2024 – February 2024',
+    focus:
+      'Prepared event run-downs, coordinated guest communication, and supported event logistics and execution.',
     accent: 'pink',
   },
   {
     id: 'ikal-hipmi',
     organization: 'IKAL HIPMI VI',
     role: 'Steering Committee Member',
-    focus: 'Contributed to structural governance, program curation, and organizational alignment.',
+    period: 'December 2023',
+    focus:
+      'Supported end-to-end event planning and execution and helped address operational changes during the event.',
     accent: 'orange',
   },
   {
     id: 'hipmi-inauguration',
     organization: 'HIPMI Inauguration',
     role: 'Master of Ceremonies',
-    focus: 'Anchored formal proceedings, speaker transitions, and audience engagement on stage.',
+    period: 'December 2023',
+    focus:
+      'Hosted the inauguration, managed audience engagement, and maintained the event schedule.',
     accent: 'blue',
   },
 ];
@@ -396,56 +397,53 @@ export const ACHIEVEMENTS: AchievementItem[] = [
   {
     id: 'kkj-2025',
     title: 'Karya Kreatif Jawa Barat (KKJ)',
-    event: 'Impactpreneur Competition',
+    event: 'Bank Indonesia Impactpreneur Competition · Sustainable Agrifood Business',
     recognition: 'Semifinalist',
     date: 'July 2025',
     summary:
-      'Recognized among regional impact-driven entrepreneurs in West Java for building scalable, socially meaningful business solutions.',
+      'Selected as a semifinalist in Bank Indonesia’s Impactpreneur competition under the Sustainable Agrifood Business sub-theme, presenting an entrepreneurial solution for environmentally responsible food systems.',
   },
 ];
 
 export const SKILL_GROUPS: SkillGroup[] = [
   {
     id: 'business',
-    title: 'BUSINESS',
+    title: 'BUSINESS & OPERATIONS',
     accent: 'orange',
     items: [
-      'Business Development',
-      'Sales & Marketing',
-      'Project Management',
-      'Financial Administration',
-      'Event Management',
+      'Sales & Promotion',
       'Customer Relationship Management',
+      'Event Coordination',
+      'Project Management',
+      'Budgeting',
+      'Financial Administration',
+      'Qualitative & Quantitative Research',
     ],
   },
   {
-    id: 'creative',
-    title: 'CREATIVE',
-    accent: 'pink',
-    items: [
-      'Canva',
-      'Adobe Photoshop',
-      'Figma',
-      'Adobe Premiere',
-      'CapCut',
-      'Content Creation',
-    ],
-  },
-  {
-    id: 'technical',
-    title: 'TECHNICAL',
+    id: 'digital-technical',
+    title: 'DIGITAL & TECHNICAL',
     accent: 'green',
     items: [
-      'Laravel',
-      'React',
-      'TypeScript',
-      'HTML',
-      'CSS',
-      'PHP',
-      'Python',
+      'Microsoft 365 (Word, Excel, PowerPoint)',
+      'Canva, Adobe Photoshop & Figma',
+      'Adobe Premiere & CapCut',
+      'Laravel & Tailwind CSS',
+      'HTML, CSS, PHP, Python & Java',
       'SQL',
-      'Tailwind CSS',
-      'Java',
+      'Cisco & Huawei',
+    ],
+  },
+  {
+    id: 'communication',
+    title: 'COMMUNICATION',
+    accent: 'pink',
+    items: [
+      'Content Creation',
+      'Presentation',
+      'Moderation',
+      'Public Speaking',
+      'Master of Ceremonies',
     ],
   },
 ];

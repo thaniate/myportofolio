@@ -15,7 +15,7 @@ export function SkillsSection() {
             </h2>
           </div>
           <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#666666]">
-            BUSINESS · CREATIVE · TECHNICAL
+            BUSINESS &amp; OPERATIONS · DIGITAL &amp; TECHNICAL · COMMUNICATION
           </p>
         </div>
 

@@ -48,22 +48,27 @@ export function AboutSection() {
                 <h2 className="font-display text-5xl sm:text-6xl font-extrabold tracking-tight text-[#171717] uppercase leading-[0.95]">
                   Hi, I&apos;m Sharla!
                 </h2>
+                <p className="mt-2.5 text-xs font-semibold tracking-[0.14em] uppercase text-[#666666]">
+                  {PROFILE.location} <span aria-hidden="true">·</span> {PROFILE.education}
+                </p>
               </div>
 
               <div className="space-y-5 text-base sm:text-[17px] leading-[1.7] text-[#333333] max-w-2xl">
                 <p>
                   I&apos;m <strong className="font-semibold text-[#171717]">Sharla Nathania Madina</strong>, a
-                  business and project-oriented individual with a strong interest in
-                  entrepreneurship, technology, marketing, and organizational development.
+                  business and project-oriented professional with experience across sales,
+                  marketing, event operations, financial administration, and student
+                  entrepreneurship.
                 </p>
                 <p>
-                  Throughout my experiences, I have explored different roles in business
-                  development, sales, financial administration, event management, project
-                  coordination, and leadership.
+                  I am experienced in coordinating teams, developing promotional initiatives,
+                  managing operational details, and communicating effectively with customers
+                  and stakeholders.
                 </p>
                 <p>
-                  I enjoy transforming ideas into practical projects, collaborating with
-                  different people, and creating solutions that bring real value.
+                  Combining hands-on commercial experience with organizational leadership and
+                  technology, I enjoy turning ideas into practical ventures that bring real
+                  value.
                 </p>
               </div>
             </div>
