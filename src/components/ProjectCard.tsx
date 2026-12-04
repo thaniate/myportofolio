@@ -1,5 +1,5 @@
 import {useState} from 'react';
-import {ArrowUpRight, FolderOpen, Globe, Leaf, Users} from 'lucide-react';
+import {ArrowUpRight, FileCheck2, FolderOpen, Globe, Leaf, Users} from 'lucide-react';
 import {ACCENT_HEX, ProjectItem} from '../data/portfolioData';
 
 interface ProjectCardProps {
@@ -24,7 +24,7 @@ function LiveSitePreview({
   kind,
   hostname,
 }: {
-  kind: 'smartwaste' | 'hipmi';
+  kind: 'smartwaste' | 'hipmi' | 'siapumkm';
   hostname: string;
 }) {
   if (kind === 'smartwaste') {
@@ -73,6 +73,61 @@ function LiveSitePreview({
               </div>
               <div className="border border-[#171717]/25 bg-[#171717] p-2">
                 <span className="block w-5 h-1.5 bg-[#B8E986] mb-1.5" />
+                <span className="block text-[10px] font-bold text-[#F8F7F3]">LIVE APP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (kind === 'siapumkm') {
+    return (
+      <div className="w-full h-full bg-[#A9D6F5]/40 p-4 sm:p-5 flex flex-col justify-between transition-transform duration-500 ease-out group-hover:scale-[1.03]">
+        {/* Browser window frame */}
+        <div className="w-full h-full bg-[#F8F7F3] border border-[#171717] flex flex-col overflow-hidden shadow-[4px_4px_0px_0px_#171717]">
+          {/* Browser address bar */}
+          <div className="flex items-center justify-between gap-2 px-3 py-2 border-b border-[#171717] bg-white">
+            <div className="flex items-center gap-1.5">
+              <span className="w-2 h-2 border border-[#171717] bg-[#A9D6F5]" />
+              <span className="w-2 h-2 border border-[#171717] bg-[#FF9C60]" />
+              <span className="w-2 h-2 border border-[#171717] bg-[#B8E986]" />
+            </div>
+            <span className="text-[10px] font-mono text-[#171717] truncate">
+              {hostname}
+            </span>
+          </div>
+
+          {/* Editorial Mini-UI Showcase */}
+          <div className="flex-1 p-4 flex flex-col justify-between">
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <p className="text-[10px] font-semibold tracking-[0.14em] uppercase text-[#666666]">
+                  MSME LICENSING PORTAL
+                </p>
+                <p className="font-display text-2xl sm:text-3xl font-extrabold uppercase tracking-tight text-[#171717] leading-none mt-1">
+                  SIAP-UMKM
+                  <br />
+                  NIB &amp; IUMK
+                </p>
+              </div>
+              <div className="w-9 h-9 border border-[#171717] bg-[#A9D6F5] flex items-center justify-center shrink-0">
+                <FileCheck2 className="w-4 h-4 text-[#171717]" />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-3 gap-2 pt-3">
+              <div className="border border-[#171717]/25 bg-white p-2">
+                <span className="block w-5 h-1.5 bg-[#A9D6F5] mb-1.5" />
+                <span className="block text-[10px] font-bold text-[#171717]">PERIZINAN</span>
+              </div>
+              <div className="border border-[#171717]/25 bg-white p-2">
+                <span className="block w-5 h-1.5 bg-[#FF9C60] mb-1.5" />
+                <span className="block text-[10px] font-bold text-[#171717]">STATUS</span>
+              </div>
+              <div className="border border-[#171717]/25 bg-[#171717] p-2">
+                <span className="block w-5 h-1.5 bg-[#A9D6F5] mb-1.5" />
                 <span className="block text-[10px] font-bold text-[#F8F7F3]">LIVE APP</span>
               </div>
             </div>

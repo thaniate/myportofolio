@@ -36,7 +36,7 @@ export interface ProjectItem {
   statusLabel?: string;
   thumbnail: string;
   thumbnailAlt: string;
-  previewKind?: 'smartwaste' | 'hipmi';
+  previewKind?: 'smartwaste' | 'hipmi' | 'siapumkm';
   accent: AccentColor;
   featured?: boolean;
 }
@@ -216,20 +216,21 @@ export const PROJECTS: ProjectItem[] = [
     featured: true,
   },
   {
-    id: 'creative-digital-projects',
+    id: 'siap-umkm',
     index: '03',
-    name: 'Creative & Digital Projects',
-    category: 'Creative',
+    name: 'SIAP-UMKM',
+    category: 'Web Development',
     description:
-      'A collection of creative work, digital content, visual design, and featured promotional showcase.',
+      'Sistem Izin dan Administrasi Pelaku UMKM — a tiered MSME licensing service portal and application status tracker for NIB & IUMK registration.',
     details:
-      'Visual communication, campaign layouts, social content systems, and short-form digital storytelling crafted across Canva, Figma, Adobe Photoshop, Premiere, and CapCut.',
-    technologies: ['Figma', 'Adobe Photoshop', 'Canva', 'Adobe Premiere', 'CapCut'],
-    websiteUrl: 'https://share.google/0YymHquw9J5jLfv4h',
-    statusLabel: 'FEATURED SHOWCASE',
-    thumbnail: '/src/assets/images/project_creative_digital_1796421238417.jpg',
-    thumbnailAlt: 'Creative direction swatches, tablet wireframes, and editorial print spreads',
-    accent: 'pink',
+      'Built and deployed live on Vercel to streamline tiered MSME business licensing workflows, administrative guidance, and real-time NIB & IUMK submission tracking.',
+    technologies: ['Web Portal', 'MSME Licensing', 'NIB & IUMK Tracking', 'Vercel'],
+    websiteUrl: 'https://siapumkm.vercel.app/',
+    statusLabel: 'LIVE WEBSITE',
+    thumbnail: '/src/assets/images/project_emkm_platform_1796421237062.jpg',
+    thumbnailAlt: 'SIAP-UMKM licensing and MSME administration portal preview',
+    previewKind: 'siapumkm',
+    accent: 'blue',
     featured: true,
   },
   {
@@ -250,24 +251,8 @@ export const PROJECTS: ProjectItem[] = [
     featured: true,
   },
   {
-    id: 'web-development-project',
-    index: '05',
-    name: 'Web Development Project',
-    category: 'Web Development',
-    description:
-      'A website project showcasing my ability to transform ideas into functional digital experiences.',
-    details:
-      'Designed and built from concept through front-end architecture, focusing on responsive layout systems, intuitive navigation, and clean presentation of brand storytelling.',
-    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'HTML', 'CSS'],
-    websiteUrl: '', // [INSERT WEBSITE URL]
-    statusLabel: 'COMING SOON',
-    thumbnail: '/src/assets/images/project_web_development_1796421237465.jpg',
-    thumbnailAlt: 'Editorial web development interface showcased on desktop display',
-    accent: 'blue',
-  },
-  {
     id: 'business-entrepreneurship',
-    index: '06',
+    index: '05',
     name: 'Business & Entrepreneurship',
     category: 'Entrepreneurship',
     description:
@@ -280,6 +265,22 @@ export const PROJECTS: ProjectItem[] = [
     thumbnail: '/src/assets/images/project_entrepreneurship_venture_1796421237211.jpg',
     thumbnailAlt: 'Business planning, brand identity cards, and product development flat-lay',
     accent: 'green',
+  },
+  {
+    id: 'creative-digital-projects',
+    index: '06',
+    name: 'Creative & Digital Projects',
+    category: 'Creative',
+    description:
+      'A collection of creative work, digital content, design, and promotional projects.',
+    details:
+      'Visual communication, campaign layouts, social content systems, and short-form digital storytelling crafted across Canva, Figma, Adobe Photoshop, Premiere, and CapCut.',
+    technologies: ['Figma', 'Adobe Photoshop', 'Canva', 'Adobe Premiere', 'CapCut'],
+    websiteUrl: '', // [INSERT PROJECT URL IF AVAILABLE]
+    statusLabel: 'COMING SOON',
+    thumbnail: '/src/assets/images/project_creative_digital_1796421238417.jpg',
+    thumbnailAlt: 'Creative direction swatches, tablet wireframes, and editorial print spreads',
+    accent: 'pink',
   },
 ];
 
@@ -315,9 +316,9 @@ export const EXPERIENCES: ExperienceItem[] = [
     accent: 'green',
   },
   {
-    id: 'houseofsbi',
+    id: 'houseofdbi',
     index: '04',
-    organization: 'HouseOfSBI',
+    organization: 'HouseOfDBI',
     role: 'Assistant Manager',
     period: 'August 2024 – April 2025',
     summary:
