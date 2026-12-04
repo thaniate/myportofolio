@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-script: "Sacramento", cursive;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-canvas: #F8F7F3;
+  --color-ink: #171717;
+  --color-muted: #666666;
+  --color-folder-blue: #A9D6F5;
+  --color-folder-pink: #F5A9C8;
+  --color-folder-orange: #FF9C60;
+  --color-folder-green: #B8E986;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F8F7F3;
+    color: #171717;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-script {
+    font-family: var(--font-script);
+  }
+}
+
+@keyframes folderFloatA {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(-3deg);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0) rotate(-1.5deg);
+  }
+}
+
+@keyframes folderFloatB {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(3deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(4.5deg);
+  }
+}
+
+@keyframes folderFloatC {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(-2deg);
+  }
+  50% {
+    transform: translate3d(0, 7px, 0) rotate(-3.5deg);
+  }
+}
+
+@keyframes folderFloatD {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(2.5deg);
+  }
+  50% {
+    transform: translate3d(0, 8px, 0) rotate(1deg);
+  }
+}
+
+.animate-folder-a {
+  animation: folderFloatA 6s ease-in-out infinite;
+}
+
+.animate-folder-b {
+  animation: folderFloatB 7s ease-in-out infinite;
+}
+
+.animate-folder-c {
+  animation: folderFloatC 6.5s ease-in-out infinite;
+}
+
+.animate-folder-d {
+  animation: folderFloatD 7.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-folder-a,
+  .animate-folder-b,
+  .animate-folder-c,
+  .animate-folder-d {
+    animation: none;
+  }
+}
